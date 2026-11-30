@@ -1,46 +1,46 @@
-SEMANA: 16/11/2026 al 22/11/2026
+SEMANA: 30/11/2026 al 22/11/2026
 
 [LUNES]
-mañana: descanso
+mañana: 9:00-13:30 | estudio
 tarde: descanso
 nocturno: descanso
 nota: 
 
 [MARTES]
-mañana: descanso
-tarde: 18:00-20:30 | lectura
+mañana: 9:00-13:30 | estudio 
+tarde: 14:00-18:00 | estudio
 nocturno: descanso
 nota:
 
 [MIÉRCOLES]
-mañana: descanso
+mañana: 9:00-13:30 | estudio
 tarde: descanso
 nocturno: descanso
-nota: viaje
+nota: 
 
 [JUEVES]
-mañana: descanso
-tarde: descanso
+mañana: 9:00-13:30 | estudio 
+tarde: 14:00-18:00 | estudio
 nocturno: descanso
-nota: viaje
+nota: 
 
 [VIERNES]
 mañana: descanso
 tarde: descanso
 nocturno: descanso
-nota: viaje
+nota: 
 
 [SÁBADO]
-mañana: descanso
+mañana:  9:00-13:30 | estudio 
 tarde: descanso
 nocturno: descanso
-nota: viaje
+nota: 
 
 [DOMINGO]
 mañana: descanso
 tarde: descanso
 nocturno: descanso
-nota: viaje
+nota: comida familiar
 
 
 [NOTAS]
