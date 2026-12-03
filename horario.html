@@ -805,47 +805,16 @@ body::before {
     return Date.UTC(year, month - 1, day) - 47 * 86400000;
   }
 
-  function choose(now = new Date()) {
-    const p = madridParts(now);
-    const day = p.month * 100 + p.day;
-    const utc = Date.UTC(p.year, p.month - 1, p.day);
-    const tuesday = carnival(p.year);
-
-    const seasons = [...cfg.estaciones].sort(
-      (a, b) => monthDay(a.inicio) - monthDay(b.inicio)
-    );
-
-    let season = seasons[seasons.length - 1];
-
-    for (const item of seasons) {
-      if (day >= monthDay(item.inicio)) season = item;
-    }
-
-    const event = cfg.eventos.find(item => {
-      if (!item.activo) return false;
-
-      if (item.regla === "entroido") {
-        return (
-          utc >= tuesday + Number(item.desdeOffset) * 86400000 &&
-          utc <= tuesday + Number(item.hastaOffset) * 86400000
-        );
-      }
-
-      return inRange(
-        day,
-        monthDay(item.desde),
-        monthDay(item.hasta)
-      );
-    });
-
-    return {
-      season: season.id,
-      event: event ? event.id : "",
-      theme: (event || season).id,
-      style: event || season,
-      seasonStyle: season
-    };
-  }
+  function choose(now=new Date()){
+  const p=madridParts(now),day=p.month*100+p.day,utc=Date.UTC(p.year,p.month-1,p.day),tuesday=carnival(p.year);
+  const seasons=[...cfg.estaciones].sort((a,b)=>monthDay(a.inicio)-monthDay(b.inicio));
+  let season=seasons[seasons.length-1];for(const s of seasons){if(day>=monthDay(s.inicio))season=s;}
+  const matches=cfg.eventos.filter(e=>e.activo&&(e.regla==='entroido'?utc>=tuesday+Number(e.desdeOffset)*86400000&&utc<=tuesday+Number(e.hastaOffset)*86400000:inRange(day,monthDay(e.desde),monthDay(e.hasta))));
+  const manual=[...cfg.estaciones,...cfg.eventos].find(t=>t.id===cfg.panelElegido);
+  const style=manual||(matches.length===1?matches[0]:season);
+  const event=cfg.eventos.some(t=>t.id===style.id)?style.id:'';
+  return {season:season.id,event,theme:style.id,style,seasonStyle:season,manual:!!manual,coinciden:matches.map(t=>t.id),pendiente:!manual&&matches.length>1};
+ }
 
   function svg(content, viewBox = "0 0 32 32") {
     return (
