@@ -37,8 +37,8 @@ nocturno: descanso
 nota: 
 
 [DOMINGO]
-mañana:  9:00-13:30 | estudio 
-tarde: descanso
+mañana:  descanso
+tarde: 15:00-18:00 | estudio  
 nocturno: descanso
 nota: 
 
