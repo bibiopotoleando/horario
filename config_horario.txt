@@ -1,16 +1,16 @@
-SEMANA: 07/12/2026 al 13/12/2026
+SEMANA: 14/12/2026 al 20/12/2026
 
 [LUNES]
-mañana: descanso
-tarde: descanso
+mañana: 9:30-13:00 | estudio
+tarde: 14:00-18:15 | estudio
 nocturno: descanso
 nota: 
 
 [MARTES]
-mañana: descanso
-tarde: descanso
+mañana: 9:00-13:30 | estudio
+tarde: 14:15-18:15 | estudio
 nocturno: descanso
-nota: festivo
+nota: 
 
 [MIÉRCOLES]
 mañana: 9:00-13:30 | estudio
@@ -19,28 +19,28 @@ nocturno: descanso
 nota: 
 
 [JUEVES]
-mañana: 9:00-13:30 | estudio
+mañana: descanso
 tarde: 14:15-18:15 | estudio
 nocturno: descanso
-nota: 
+nota: psicólogo por la mañana
 
 [VIERNES]
-mañana: descanso
-tarde: 16:00-20:30 | estudio
+mañana: 9:00-13:30 | estudio
+tarde: 15:00-18:45 | estudio
 nocturno: descanso
 nota: 
 
 [SÁBADO]
-mañana:  9:00-13:30 | estudio 
+mañana:  descanso
 tarde: descanso
 nocturno: descanso
-nota: 
+nota: comida familiar
 
 [DOMINGO]
 mañana:  descanso
 tarde: 15:00-18:00 | estudio  
 nocturno: descanso
-nota: 
+nota: recados por la mañana
 
 
 [NOTAS]
