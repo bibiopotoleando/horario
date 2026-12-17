@@ -25,7 +25,7 @@ nocturno: descanso
 nota: psicólogo por la mañana
 
 [VIERNES]
-mañana: 9:00-13:30 | estudio
+mañana: descanso
 tarde: 15:00-18:45 | estudio
 nocturno: descanso
 nota: 
