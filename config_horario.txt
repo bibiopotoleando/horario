@@ -37,10 +37,10 @@ nocturno: descanso
 nota: comida familiar
 
 [DOMINGO]
-mañana:  descanso
-tarde: 15:00-18:00 | estudio  
+mañana:  09:30-13:30 | estudio
+tarde: descanso
 nocturno: descanso
-nota: recados por la mañana
+nota: amigos en casa de tarde :)
 
 
 [NOTAS]
