@@ -1,46 +1,46 @@
-SEMANA: 14/12/2026 al 20/12/2026
+SEMANA: 21/12/2026 al 27/12/2026
 
 [LUNES]
-mañana: 9:30-13:00 | estudio
-tarde: 14:00-18:15 | estudio
+mañana: 8:30-14:00 | estudio
+tarde: 16:00-18:45 | estudio
 nocturno: descanso
-nota: 
+nota: manicura navideña 🌲
 
 [MARTES]
-mañana: 9:00-13:30 | estudio
-tarde: 14:15-18:15 | estudio
+mañana: 8:00-12:00 | estudio
+tarde: 15:00-19:00 | estudio
 nocturno: descanso
-nota: 
+nota: cosas administrativas de persona adulta 
 
 [MIÉRCOLES]
 mañana: 9:00-13:30 | estudio
-tarde: 14:15-18:15 | estudio
+tarde: 14:30-18:45 | estudio
 nocturno: descanso
 nota: 
 
 [JUEVES]
 mañana: descanso
-tarde: 14:15-18:15 | estudio
+tarde: descanso
 nocturno: descanso
-nota: psicólogo por la mañana
+nota: ¡nochebuena!
 
 [VIERNES]
 mañana: descanso
-tarde: 15:00-19:30 | estudio
+tarde: descanso
 nocturno: descanso
-nota: 
+nota: ¡navidad!
 
 [SÁBADO]
 mañana:  descanso
 tarde: descanso
 nocturno: descanso
-nota: comida familiar
+nota: descanso resaquil
 
 [DOMINGO]
-mañana:  09:30-13:30 | estudio
+mañana: descanso
 tarde: descanso
 nocturno: descanso
-nota: amigos en casa de tarde :)
+nota: vacaciones Lanzarote 🔥
 
 
 [NOTAS]
