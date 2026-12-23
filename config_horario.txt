@@ -8,13 +8,13 @@ nota: manicura navideña 🌲
 
 [MARTES]
 mañana: 8:00-12:00 | estudio
-tarde: 15:00-19:30 | estudio
+tarde: 15:00-19:00 | estudio
 nocturno: descanso
 nota: cosas administrativas de persona adulta 
 
 [MIÉRCOLES]
-mañana: 8:00-12:00 | estudio
-tarde: 15:00-19:00 | estudio
+mañana: 9:00-12:00 | estudio
+tarde: 15:00-19:30 | estudio
 nocturno: descanso
 nota: cosas administrativas de persona adulta 
 
