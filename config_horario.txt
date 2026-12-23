@@ -14,7 +14,7 @@ nota: cosas administrativas de persona adulta
 
 [MIÉRCOLES]
 mañana: 9:00-12:00 | estudio
-tarde: 15:00-19:30 | estudio
+tarde: 15:00-20:30 | estudio
 nocturno: descanso
 nota: cosas administrativas de persona adulta 
 
